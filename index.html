@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Page Title</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/index.css">
+</head>
+
+<body>
+
+  <!--Header & Nav Bar Sticky Conatiner-->
+  <div class="header-nav-container">
+    <!-- Header -->
+    <header>
+      <div class="header-container">
+
+        <div class="product">
+          <li class="product-link">Product</li>
+          <div class="product content">
+            <li>Product-clone</li>
+          </div>
+        </div>
+
+        <div class="solutions">
+          <li class="solutions-link">Solutions</li>
+          <div class="solutions content">
+            <li>Solutions-clone</li>
+          </div>
+        </div>
+
+        <div class="resources">
+          <li class="resources-link">Resources</li>
+          <div class="resources content">
+            <li>Resources-clone</li>
+          </div>
+        </div>
+
+
+        <div class="pricing">
+          <li class="pricing-link">Pricing</li>
+          <div class="pricing content">
+            <li>
+              pricing-clone about-clone Lorem ipsum dolor sit amet consectetur adipisicing
+            </li>
+          </div>
+        </div>
+
+      </div>
+
+      <!--Navigation Entity-bar for header-->
+      <div onclick="cyfer()" id="bars">
+        <li id="bars-link">&#x2630;</li>
+        <div id="bars-link-pages">
+          <ul id="bars-ul">
+            <li id="bars-product-link"><a href="#">Product</a></li>
+            <li id="bars-solutions-link"><a href="">Solutions</a></li>
+            <li id="bars-resources-link"><a href="">Resources</a></li>
+            <li id="bars-pricing-link"><a href="">Pricing</a></li>
+          </ul>
+
+        </div>
+      </div>
+    </header>
+
+    <!-- Navigation Bar -->
+    <div class="navbar">
+      <a onclick="home()" class="home" href="#">Home</a>
+      <a href="#">News</a>
+      <a href="#">Blog</a>
+      <a href="#">About</a>
+    </div>
+  </div>
+
+  <!--Home Content-->
+  <div id="home-content">
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium perferendis natus eum tenetur eos, quaerat
+      quae ipsam est iste omnis debitis eligendi, officiis quia dolor perspiciatis fugit ea consequatur neque? Lorem
+      ipsum dolor sit amet consectetur adipisicing elit. Et ipsa aliquam exercitationem, rerum deserunt maxime
+      consequuntur commodi minima consectetur quidem in nihil iure omnis eius ab natus eveniet dicta autem!
+  </div>
+
+
+  <!-- Content Container -->
+  <div class="container">
+    <!--Side Content-->
+    <div class="side">
+      <h2>About Me</h2>
+      <h5>Photo of me:</h5>
+      <div class="profile-image">
+        <img src="/image/HTML5 logo PNG.jpg" alt="" width="100%">
+      </div>
+      <p>Hi, I'm Courageous, a passionate web developer dedicated to turning ideas into impactful visuals and
+        experiences. I love blending creativity with strategy to create that's not only beautify but meaningful. with 1
+        month of experience and a strong focus on Ux design, storytelling, I strive to deliver project that connet,
+        inspire, and leave a lasting impression</p>
+      <h3>LET'S CONNECT</h3>
+      <p>I'm always excited to take on new challenges and collaborate with inspiring people.</p>
+      <div class="fakeimg" style="height:60px;">Image</div><br>
+      <div class="fakeimg" style="height:60px;">Image</div><br>
+      <div class="fakeimg" style="height:60px;">Follow me on instagram</div>
+    </div>
+
+    <!--Main Content-->
+    <div class="main">
+      <h2>TITLE HEADING</h2>
+      <h5>Title description, Oct 7, 2025</h5>
+      <div class="fakeimg" style="height:200px;">Image</div>
+      <p>Some text..</p>
+      <p>Each project in this portfolio reflects my commitment to quality creativity and collaboration. from concept of
+        completion, I focus on understanding clients needs and transfering them into designs that speak their language
+      </p>
+      <br>
+      <h2>TITLE HEADING</h2>
+      <h5>Title description, Sep 2, 2025</h5>
+      <div class="fakeimg" style="height:200px;">Image</div>
+      <p>Some text..</p>
+      <p>Sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod
+        tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullam.
+      </p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <h4>&#169;2025 Courageous. All-Right Reserved</h4>
+  </footer>
+
+
+  <script>
+    let contentbox = document.getElementById("bars-link-pages");
+    function cyfer() {
+      if (contentbox.style.right == "100%") {
+        contentbox.style.right = "0";
+      } else {
+        contentbox.style.right = "100%";
+      }
+    }
+
+  </script>
+
+</body>
+
+</html>

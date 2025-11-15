@@ -1,0 +1,241 @@
+:root {
+  --font-size: 1.2rem;
+  --line-height: 1.8;
+  --letter-spacing: 1px;
+  --word-spacing: 2px;
+
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+/*Header & Nav Bar Sticky Conatiner*/
+.header-nav-container {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+.header-container {
+  display: flex;
+}
+
+/* Header */
+header {
+  display: flex;
+  position: relative;
+  justify-content: space-between;
+  text-align: center;
+  background: #ffffff;
+  box-shadow: 0px 8px 18px 0px rgba(0, 0, 0, 1.0);
+  color: black;
+  font-size: var(--font-size);
+}
+
+.product,
+.solutions,
+.resources,
+.pricing {
+  padding: 30px;
+  cursor: pointer;
+}
+
+.product-link::after {
+  content: '';
+  position: absolute;
+  border-width: 10px;
+  border-style: solid;
+  margin: 10px;
+  border-color: black transparent transparent transparent;
+}
+
+.product:hover {
+  color: red;
+}
+
+.content {
+  position: absolute;
+  left: 0;
+  right: 0;
+  display: none;
+}
+
+/*Navigation Entity-bar for header*/
+#bars {
+  display: none;
+  cursor: pointer;
+}
+
+#bars:hover{
+  background-color: #f9f9f9;
+}
+
+
+#bars-link {
+  padding: 20PX 25px;
+}
+
+#bars-link-pages {
+  position: absolute;
+  background-color: aqua;
+  right: 100%;
+  width: 100%;
+  height: auto;
+  transition: 0.5s ease;
+  z-index: 1;
+  background-color: #f1f1f1;
+  height: 100vh;
+  border-radius: 0px 10px;
+}
+
+#bars-ul{
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  line-height: 2.0;  
+  text-align: start;
+}
+
+#bars-ul a{
+  padding: 7px 25px;
+  display: block;
+  text-decoration: none;
+  font-family: 'Courier New', Courier, monospace;
+  color: #333333;
+}
+
+#bars a:hover{
+  background-color: #f9f9f9;
+  text-decoration: underline;
+}
+
+li {
+  padding: 0;
+  margin: 0;
+  list-style-type: none;
+}
+
+/* Top navigation bar */
+.navbar {
+  display: flex;
+  background-color: #333333;
+  transition: .5s ease;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.5);
+
+}
+
+/* Navigation bar links */
+.navbar a {
+  color: white;
+  padding: 25px 30px;
+  text-decoration: none;
+  text-align: center;
+  font-size: var(--font-size);
+}
+
+/* Navigation bar links (Home Content)*/
+.home {
+  position: relative;
+}
+
+#home-content {
+  position: absolute;
+  background-color: dodgerblue;
+  border: solid;
+  display: none;
+  height: auto;
+  z-index: 2;
+}
+
+/* Change color on hover */
+.navbar a:hover {
+  background-color: #070106;
+  color: white;
+  transition: .5s ease;
+}
+
+/* Column container */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* Sidebar/left column */
+.side {
+  flex: 30%;
+  background-color: #f1f1f1;
+  padding: 20px;
+  font-size: var(--font-size);
+  line-height: var(--line-height);
+  letter-spacing: var(--letter-spacing);
+  word-spacing: var(--word-spacing);
+
+}
+
+/* Main column */
+.main {
+  flex: 70%;
+  background-color: white;
+  padding: 20px;
+  font-size: var(--font-size);
+  line-height: var(--line-height);
+  letter-spacing: var(--letter-spacing);
+  word-spacing: var(--word-spacing);
+
+}
+
+/* Fake image, just for this example */
+
+.fakeimg {
+  width: 100%;
+  background-color: #F7F1E6;
+}
+
+.profile-image {
+  background-color: #f1f1f1;
+  margin: auto;
+  max-width: 400px;
+  border-radius: 50%;
+
+}
+
+.profile-image img {
+  border-radius: 50%;
+}
+
+
+/* Footer */
+footer {
+  padding: 20px;
+  text-align: center;
+  background: #EADAC0;
+}
+
+/* Responsive layout - when the screen is less than 700px wide, make the two columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 700px) {
+
+  .container,
+  .navbar {
+    flex-direction: column;
+  }
+
+  .header-container {
+    display: none !important;
+  }
+
+  #bars {
+    display: block !important;
+    font-weight: 900;
+    border: 1px solid #ccc;
+    margin:5px 2px;
+    border-radius: 10px;
+  }
+}
